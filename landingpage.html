@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smootiesh</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+body{
+    font-family:'Poppins', sans-serif;
+    margin:0;
+    background:#fff0f5;
+    color:#6b4b4b;
+}
+
+/* NAVBAR */
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(255,192,203,0.9);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 8%;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width: 120px;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#6b4b4b;
+}
+
+/* HERO */
+.hero{
+    height:130vh;
+    background: linear-gradient(rgba(255,182,193,0.6), rgba(255,182,193,0.6)),
+    url(c:\Users\Safa Azzahra\Downloads\imgres.htm)
+    background-size:cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.btn{
+    padding:12px 25px;
+    background:#ff69b4;
+    border:none;
+    border-radius:25px;
+    color:white;
+    cursor:pointer;
+}
+
+/* SECTION */
+.section{
+    padding:80px 10%;
+    text-align:center;
+}
+
+/* PRODUCTS */
+.products{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+/* GALLERY */
+.gallery{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.gallery img{
+    width:200px;
+    border-radius:15px;
+}
+
+/* CONTACT */
+.contact-box{
+    background:#ffe4ec;
+    padding:30px;
+    border-radius:20px;
+    display:inline-block;
+}
+
+.wa-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 20px;
+    background:#25D366;
+    color:white;
+    border-radius:20px;
+    text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+    background:#ffc0cb;
+    padding:20px;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        <!-- GANTI src INI DENGAN FILE LOGO LO -->
+        <img src="download.png" alt="logo">
+        <h2>Smootiesh 🍓</h2>
+    </div>
+
+    <div>
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Sweet & Fresh Everyday 💖</h1>
+    <img src="Fresh smoothy drink with igredients by Neirfy on @creativemarket.jpg">
+    <p>Minuman sehat dari buah pilihan terbaik</p>
+
+    <!-- TOMBOL WA -->
+    <a href="https://wa.me/6282257098194">
+        <button class="btn">Order via WhatsApp</button>
+    </a>
+</section>
+
+<!-- MENU -->
+<section class="section" id="menu">
+    <h2>Our Smoothies</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888">
+            <h3>Strawberry Smoothie</h3>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Safa Azzahra\Downloads\3200ba66498a3ec62e23fa527eca92dd.jpg">
+            <h3>Mango Smoothie</h3>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Safa Azzahra\Downloads\b7c9f25f0c6394d2955fd0d4c0ce4530.jpg">
+            <h3>Berry Mix</h3>
+        </div>
+    </div>
+</section>
+
+<!--- GALLERY -->
+<section class="section">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e">
+        <img src="https://images.unsplash.com/photo-1505253210343-bef5c8c38b0d">
+        <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+        <p>📞 6282257098194</p>
+
+        <!-- WA CLICK -->
+        <a class="wa-btn" href="https://wa.me/6282257098194">
+            Chat WhatsApp 💬
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Smootiesh 💖
+</footer>
+
+</body>
+</html>
